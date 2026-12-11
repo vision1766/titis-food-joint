@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Titi's Joint — Good Food... Good Mood... Order oil rice by phone or WhatsApp.">
+  <meta name="theme-color" content="#d90016">
+  <title>TITI'S JOINT | Good Food... Good Mood...</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a href="index.html" class="logo-wrap" aria-label="Titi's Joint home">
+      <span class="brand-kicker">WELCOME TO</span>
+      <h1>TITI'S <span>JOINT</span></h1>
+      <p>Good Food... Good Mood...</p>
+    </a>
+    <a class="header-order" href="#order">Order Now</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">TASTY • AFFORDABLE • SATISFYING</span>
+        <h2>Good Food.<br><em>Good Mood.</em></h2>
+        <p>Fresh, satisfying oil rice made to put you in a good mood. Choose your favourite combination and place your order.</p>
+        <a class="primary-link" href="#menu">Explore the menu</a>
+      </div>
+      <div class="hero-flyer">
+        <img src="titis-flyer.png" alt="Titi's Joint food flyer showing oil rice menu and prices">
+      </div>
+    </section>
+    
+    <section class="menu" id="menu">
+      <div class="section-heading">
+        <span class="eyebrow">CHOOSE YOUR COMBINATION</span>
+        <h2>Our Oil Rice Menu</h2>
+        <p>Pick your favourite plate.</p>
+      </div>
+      <div class="food-list">
+        <article class="food">
+          <div class="food-top"><span class="food-number">01</span><span class="food-tag">CLASSIC</span></div>
+          <h3>Oil Rice and Egg</h3>
+          <p class="food-description">A satisfying plate of oil rice served with egg.</p>
+          <p class="price">GH₵15</p>
+          <button type="button" class="choose-food" data-food="Oil Rice and Egg">Order this</button>
+        </article>
+        <article class="food">
+          <div class="food-top"><span class="food-number">02</span><span class="food-tag">FAVOURITE</span></div>
+          <h3>Oil Rice, Egg and Sausage</h3>
+          <p class="food-description">Oil rice with egg and sausage.</p>
+          <p class="price">GH₵20</p>
+          <button type="button" class="choose-food" data-food="Oil Rice and Egg, Sausage">Order this</button>
+        </article>
+        <article class="food featured">
+          <div class="food-top"><span class="food-number">03</span><span class="food-tag">LOADED PLATE</span></div>
+          <h3>Oil Rice with Egg, Sausage, Conbeef, Sardine and Gizzard</h3>
+          <p class="food-description">A loaded combination with all the extras listed on our flyer.</p>
+          <p class="price">GH₵35–40</p>
+          <button type="button" class="choose-food" data-food="Oil Rice and Egg, Sausage, Conbeef, Sardine and Gizzard">Order this</button>
+        </article>
+        <article class="food">
+          <div class="food-top"><span class="food-number">04</span><span class="food-tag">SPECIAL</span></div>
+          <h3>Guy Guy Oil Rice</h3>
+          <p class="food-description">Our Guy Guy Oil Rice special.</p>
+          <p class="price">GH₵50 and above</p>
+          <button type="button" class="choose-food" data-food="Guy Guy Oil Rice">Order this</button>
+        </article>
+      </div>
+      <p class="menu-note">Please confirm the final price and availability with us when placing your order.</p>
+    </section>
+
+    <section class="order" id="order">
+      <div class="order-intro">
+        <span class="eyebrow">LET'S GET YOU FED</span>
+        <h2>Place Your Order</h2>
+        <p>Fill in your details and send your order directly to Titi's Joint on WhatsApp.</p>
+      </div>
+      <div class="order-form">
+        <label for="foodChoice">Choose your meal</label>
+        <select id="foodChoice">
+          <option value="Oil Rice and Egg">Oil Rice and Egg — GH₵15</option>
+          <option value="Oil Rice and Egg, Sausage">Oil Rice and Egg, Sausage — GH₵20</option>
+          <option value="Oil Rice and Egg, Sausage, Conbeef, Sardine and Gizzard">Oil Rice with Egg, Sausage, Conbeef, Sardine and Gizzard — GH₵35–40</option>
+          <option value="Guy Guy Oil Rice">Guy Guy Oil Rice — GH₵50 and above</option>
+        </select>
+
+        <div class="form-row">
+          <div>
+            <label for="quantity">Quantity</label>
+            <input id="quantity" type="number" min="1" step="1" value="1" required>
+          </div>
+          <div>
+            <label for="customer">Your name</label>
+            <input id="customer" type="text" placeholder="Enter your name" autocomplete="name" required>
+          </div>
+        </div>
+
+        <label for="fulfilment">How would you like to receive your order?</label>
+        <select id="fulfilment" required>
+          <option value="Pickup">Pickup</option>
+          <option value="Delivery">Delivery</option>
+        </select>
+
+        <label for="orderLocation">Your location / delivery address</label>
+        <input id="orderLocation" type="text" placeholder="Enter your area, street or landmark">
+        <p class="field-help" id="locationHelp">Required for delivery. For pickup, you can leave this blank or add pickup instructions.</p>
+
+        <label for="orderNote">Additional details (optional)</label>
+        <textarea id="orderNote" rows="3" placeholder="Add any special instructions"></textarea>
+        <button type="button" class="submit-order" onclick="sendOrder()">Send order on WhatsApp</button>
+        <p class="order-note">WhatsApp will open with your order details ready. Review them and press Send.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div>
+        <span class="eyebrow">WE'RE READY FOR YOUR ORDER</span>
+        <h2>Contact Titi's Joint</h2>
+        <p>Call us or send a WhatsApp message to place an order or ask a question.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="contact-card" href="tel:0592412224"><span class="contact-icon">☎</span><span><small>CALL US</small><strong>0592412224</strong></span></a>
+        <a class="contact-card whatsapp" href="https://wa.me/233504165771" target="_blank" rel="noopener"><span class="contact-icon">◉</span><span><small>WHATSAPP</small><strong>0504165771</strong></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-tagline">Good Food... Good Mood...</p>
+    <p>TITI'S JOINT</p>
+    <p class="footer-small">Tasty • Affordable • Satisfying</p>
+    <p class="food-tag">Created By <WhoisVision class="org">WhoisVision</WhoisVision></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
